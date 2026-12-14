@@ -210,6 +210,7 @@ button:active {
 }
 
 .header__img--wrapper {
+  position: relative;
   padding: 20px;
   z-index: 2; /* This has a higher z-index than our wave so it will always appear in front of the wave no matter the size of your screen */
 }
